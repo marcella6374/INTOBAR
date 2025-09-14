@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>Permainan Kad Susun Nama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🃏 Permainan Kad Susun Nama</h1>
+  <p>Seret kad ke dalam kotak mengikut urutan A → Z</p>
+
+  <div id="info">
+    <h2 id="level">Level: 1</h2>
+    <h2 id="score">Markah: 0</h2>
+    <h2 id="timer">Masa: 60s</h2>
+  </div>
+
+  <div id="game-board"></div>
+  <h2>Susun Di Sini:</h2>
+  <div id="drop-zone"></div>
+
+  <h2 id="status"></h2>
+  <button id="nextBtn" style="display:none;">➡️ Seterusnya</button>
+
+  <!-- Bunyi efek -->
+  <audio id="sound-correct" src="https://assets.mixkit.co/sfx/preview/mixkit-correct-answer-tone-2870.mp3"></audio>
+  <audio id="sound-wrong" src="https://assets.mixkit.co/sfx/preview/mixkit-wrong-answer-fail-notification-946.mp3"></audio>
+  <audio id="bg-music" src="https://www.bensound.com/bensound-music/bensound-funday.mp3" loop></audio>
+
+  <script src="game.js"></script>
+</body>
+</html>
